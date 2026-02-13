@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charanjeet's Valentine Hack | 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="loveSong" src="love-song.mp3" loop preload="auto"></audio>
+    <div class="bg-orbs" aria-hidden="true">
+        <span class="orb orb-a"></span>
+        <span class="orb orb-b"></span>
+        <span class="orb orb-c"></span>
+    </div>
+    <div id="heart-field" aria-hidden="true"></div>
+
+    <div id="buffer-screen">
+        <div class="ripple-heart">
+            <div></div><div></div>
+            <span class="main-heart">❤️</span>
+        </div>
+        <p class="loading-text">Are you a Netflix show? Because I want to binge-watch you all night.</p>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="profile-cover-wrap">
+            <img src="profile.jpg" alt="Charanjeet profile photo" class="profile-cover">
+        </div>
+
+        <div class="profile-content">
+            <div class="profile-title-row">
+                <h2>Charanjeet</h2>
+                <span class="verified-dot">✓</span>
+            </div>
+
+            <p class="profile-subtitle">Profile</p>
+
+            <div class="social-row">
+                <a class="social-btn social-link social-instagram" href="https://www.instagram.com/_charanjeet18/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram profile">
+                    <svg class="social-icon" viewBox="0 0 24 24" role="img" aria-hidden="true">
+                        <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 1.8A3.96 3.96 0 0 0 3.8 7.75v8.5a3.96 3.96 0 0 0 3.95 3.95h8.5a3.96 3.96 0 0 0 3.95-3.95v-8.5a3.96 3.96 0 0 0-3.95-3.95h-8.5Zm8.95 1.6a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"></path>
+                    </svg>
+                </a>
+                <a class="social-btn social-link social-x" href="https://x.com/Charanjeet0801" target="_blank" rel="noopener noreferrer" aria-label="Open X profile">
+                    <svg class="social-icon" viewBox="0 0 24 24" role="img" aria-hidden="true">
+                        <path d="M18.9 2h3.1l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.5 22H3.3l7.3-8.4L1 2h6.3l4.3 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"></path>
+                    </svg>
+                </a>
+                <a class="social-btn social-link social-whatsapp" href="https://wa.me/918279084041" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat">
+                    <svg class="social-icon" viewBox="0 0 24 24" role="img" aria-hidden="true">
+                        <path d="M20 3.9A10 10 0 0 0 4.2 16l-1.1 4 4.1-1.1A10 10 0 1 0 20 3.9Zm-8 16.4a8.3 8.3 0 0 1-4.2-1.2l-.3-.2-2.4.7.7-2.3-.2-.3a8.3 8.3 0 1 1 6.4 3.3Zm4.6-6.2c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.2l-.6.7c-.2.2-.4.3-.7.1a6.8 6.8 0 0 1-2-1.2 7.3 7.3 0 0 1-1.4-1.8c-.1-.3 0-.5.2-.6l.5-.6c.2-.2.2-.4.3-.6 0-.2 0-.4-.1-.5l-.9-2.1c-.2-.4-.5-.4-.7-.4h-.6c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1 0 1.3.9 2.5 1 2.7.1.2 1.8 2.9 4.5 4 .6.3 1.1.5 1.5.6.6.2 1.1.2 1.5.1.5-.1 1.8-.7 2-1.4.2-.7.2-1.3.1-1.4-.1-.2-.3-.2-.6-.3Z"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="info-block">
+                <h3>About Me</h3>
+                <p>Romantic.. Loyal heart. Loves deep talks, night rides, and making memories that last forever. foodie, Night Person</p>
+            </div>
+
+            <div class="info-block">
+                <h3>Interests</h3>
+                <div class="interest-row">
+                    <span class="interest-pill">Music</span>
+                    <span class="interest-pill">Travel</span>
+                    <span class="interest-pill">Gaming</span>
+                </div>
+            </div>
+
+            <button type="button" class="close-profile-btn" onclick="toggleMenu()">Close Profile</button>
+        </div>
+    </aside>
+
+    <div id="sidebar-backdrop" onclick="toggleMenu()"></div>
+
+    <header id="main-header" class="hidden reveal-up">
+        <div class="menu-entry">
+            <button class="menu-btn" onclick="toggleMenu()" aria-label="Open profile menu">
+                <img src="profile.jpg" alt="Open profile" class="menu-avatar">
+                <span class="avatar-ring"></span>
+            </button>
+            <span class="profile-label">Profile</span>
+        </div>
+        <div class="nav-title">Find My Love</div>
+        <div class="header-spacer" aria-hidden="true"></div>
+    </header>
+
+    <div class="container hidden reveal-up" id="main-container">
+        <div id="step1" class="card pop-in">
+            <div class="icon">🌹</div>
+            <h2>Love Meter</h2>
+            <p>Verify connection with <b>Charanjeet</b></p>
+            <input type="text" id="herName" placeholder="Enter your name">
+            <div class="plus">+</div>
+            <div class="my-name">Charanjeet</div>
+            <button onclick="calculateLove()">Analyze Compatibility</button>
+        </div>
+
+        <div id="step2" class="card hidden pop-in">
+            <h2 class="fancy pink">Syncing Hearts...</h2>
+            <div class="progress-bar"><div id="fill" class="fill"></div></div>
+            <div id="percent">0%</div>
+        </div>
+
+        <div id="step3" class="card hidden pop-in">
+            <h1 class="fancy bigger pink">Will you be my Valentine?</h1>
+            <div class="btn-box">
+                <button id="yesBtn" onclick="showFinal()">YES! ❤️</button>
+                <button id="noBtn">No 💔</button>
+            </div>
+        </div>
+
+        <div id="step4" class="card hidden pop-in">
+            <img src="valentines-card.jpg" class="final-img" alt="Valentine's Day image" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/736230/pexels-photo-736230.jpeg?auto=compress&cs=tinysrgb&w=400';">
+            <h1 class="fancy bigger pink">It's a Date! 💐</h1>
+            <button type="button" onclick="openCalendarStep()">Pick Date in February</button>
+        </div>
+
+        <div id="step5" class="card hidden pop-in calendar-card">
+            <h2 class="fancy pink">Choose Our Date</h2>
+            <p class="calendar-subtext">Select one day in February 2026</p>
+            <div class="calendar-wrap">
+                <div class="calendar-head">
+                    <span>February 2026</span>
+                </div>
+                <div class="weekday-row">
+                    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                </div>
+                <div id="calendarDays" class="calendar-grid"></div>
+            </div>
+            <p id="dateStatus" class="date-status">No date selected yet.</p>
+            <button id="confirmDateBtn" type="button" onclick="confirmDate()" disabled>Confirm Our Date</button>
+        </div>
+
+        <div id="step6" class="card hidden pop-in meet-card">
+            <h2 class="fancy pink">Date Meeting Fixed</h2>
+            <p id="meetText" class="meet-text">We will meet on your selected date.</p>
+            <p class="meet-note">Now all that is left is to show up with a smile ❤️</p>
+            <button type="button" class="home-btn" onclick="goHome()">Go to Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
